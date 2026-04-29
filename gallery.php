@@ -28,7 +28,7 @@ usort($images, static fn($a, $b) => $b['mtime'] <=> $a['mtime']);
 </head>
 <body>
   <header class="site-header"><nav class="navbar navbar-expand-lg navbar-dark container py-3"><a class="navbar-brand d-flex align-items-center gap-2" href="./"><span class="brand-mark">GR</span><span>Glush Repair</span></a><div class="ms-auto"><a class="btn btn-accent btn-sm" href="./#contacts">Записаться</a></div></nav></header>
-  <main><section><div class="container"><div class="section-kicker">Галерея</div><h1 class="display-5 fw-bold mb-5">Фото работ по выхлопным системам</h1><div class="gallery-grid">
+  <main><section><div class="container"><div class="section-kicker">Галерея</div><h1 class="display-5 fw-bold mb-5">Галерея</h1><div class="gallery-grid">
   <?php foreach ($images as $image): ?>
     <a href="<?= htmlspecialchars($image['src'], ENT_QUOTES) ?>" target="_blank"><img src="<?= htmlspecialchars($image['src'], ENT_QUOTES) ?>" alt="Ремонт выхлопной системы" loading="lazy"></a>
   <?php endforeach; ?>
