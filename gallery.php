@@ -25,8 +25,21 @@ usort($images, static fn($a, $b) => $b['mtime'] <=> $a['mtime']);
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+      (function(m,e,t,r,i,k,a){
+          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+          m[i].l=1*new Date();
+          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=108980670', 'ym');
+
+      ym(108980670, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <!-- /Yandex.Metrika counter -->
 </head>
 <body>
+  <noscript><div><img src="https://mc.yandex.ru/watch/108980670" style="position:absolute; left:-9999px;" alt=""></div></noscript>
   <header class="site-header"><nav class="navbar navbar-expand-lg navbar-dark container py-3"><a class="navbar-brand d-flex align-items-center gap-2" href="./"><span class="brand-mark">GR</span><span>Glush Repair</span></a><div class="ms-auto"><a class="btn btn-accent btn-sm" href="./#contacts">Записаться</a></div></nav></header>
   <main><section><div class="container"><h1 class="display-5 fw-bold mb-5">Галерея</h1><div class="gallery-grid">
   <?php foreach ($images as $image): ?>
